@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap");
+
+:root {
+  --serif: "Cormorant Garamond", "Georgia", serif;
+  --sans: "Outfit", "Helvetica Neue", sans-serif;
+  --black: #12100e;
+  --ivory: #f5f0eb;
+  --beige: #c6b7a4;
+  --gold: #c6b7a4;
+  --muted: #7d7268;
+  --champagne: #d4c5b0;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--black);
+  color: var(--ivory);
+  overflow-x: hidden;
+  font-family: var(--sans);
+}
+
+::selection {
+  background: rgba(198, 183, 164, 0.2);
+  color: var(--ivory);
+}
+
+::-webkit-scrollbar {
+  width: 3px;
+}
+::-webkit-scrollbar-track {
+  background: var(--black);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(198, 183, 164, 0.1);
+}
+
+a {
+  cursor: pointer;
+}
+
+/* Luxury form styles */
+input,
+textarea,
+select {
+  font-family: var(--sans);
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill {
+  -webkit-text-fill-color: var(--ivory);
+  -webkit-box-shadow: 0 0 0px 1000px var(--black) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
